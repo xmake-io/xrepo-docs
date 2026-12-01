@@ -21838,7 +21838,7 @@ add_requires("pqp")
 | -- | -- |
 | Homepage | [https://github.com/axisvela/praxo-core](https://github.com/axisvela/praxo-core) |
 | License | MIT |
-| Versions | 0.13.0 |
+| Versions | 0.13.0, 0.16.0 |
 | Architectures | arm64-v8a, armeabi, armeabi-v7a, mip64, mips, riscv64, x86, x86_64 |
 | Definition | [praxo-core/xmake.lua](https://github.com/xmake-io/xmake-repo/blob/master/packages/p/praxo-core/xmake.lua) |
 
