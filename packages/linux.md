@@ -34678,6 +34678,30 @@ add_requires("quickcpplib")
 ```
 
 
+### quickfix (linux)
+
+
+| Description | *A free and open source implementation of the FIX protocol.* |
+| -- | -- |
+| Homepage | [https://github.com/quickfix/quickfix](https://github.com/quickfix/quickfix) |
+| License | QuickFIX |
+| Versions | 1.16.0 |
+| Architectures | arm64, armv7, armv7s, i386, loong64, mips, mips64, mips64el, mipsel, ppc, ppc64, ppc64el, riscv64, s390x, sparc64, x86_64 |
+| Definition | [quickfix/xmake.lua](https://github.com/xmake-io/xmake-repo/blob/master/packages/q/quickfix/xmake.lua) |
+
+##### Install command
+
+```console
+xrepo install quickfix
+```
+
+##### Integration in the project (xmake.lua)
+
+```lua
+add_requires("quickfix")
+```
+
+
 ### quickjs (linux)
 
 
@@ -38074,7 +38098,7 @@ add_requires("soplex")
 | -- | -- |
 | Homepage | [https://github.com/xDimon/soralog](https://github.com/xDimon/soralog) |
 | License | Apache-2.0 |
-| Versions | v0.4.0, v0.4.1 |
+| Versions | v0.4.0, v0.4.1, v0.5.0 |
 | Architectures | arm64, armv7, armv7s, i386, loong64, mips, mips64, mips64el, mipsel, ppc, ppc64, ppc64el, riscv64, s390x, sparc64, x86_64 |
 | Definition | [soralog/xmake.lua](https://github.com/xmake-io/xmake-repo/blob/master/packages/s/soralog/xmake.lua) |
 
@@ -43810,7 +43834,7 @@ add_requires("whisper.cpp")
 | Description | *WIGXJPF evaluates Wigner 3j, 6j and 9j symbols accurately using prime factorisation and multi-word integer arithmetic.* |
 | -- | -- |
 | Homepage | [https://fy.chalmers.se/subatom/wigxjpf/](https://fy.chalmers.se/subatom/wigxjpf/) |
-| License | table: 0x5a6899c1d5e0 |
+| License | table: 0x5800ef438860 |
 | Versions | 1.13 |
 | Architectures | arm64, armv7, armv7s, i386, loong64, mips, mips64, mips64el, mipsel, ppc, ppc64, ppc64el, riscv64, s390x, sparc64, x86_64 |
 | Definition | [wigxjpf/xmake.lua](https://github.com/xmake-io/xmake-repo/blob/master/packages/w/wigxjpf/xmake.lua) |

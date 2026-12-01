@@ -24301,7 +24301,7 @@ add_requires("sophus")
 | -- | -- |
 | Homepage | [https://github.com/xDimon/soralog](https://github.com/xDimon/soralog) |
 | License | Apache-2.0 |
-| Versions | v0.4.0, v0.4.1 |
+| Versions | v0.4.0, v0.4.1, v0.5.0 |
 | Architectures | arm, arm64, armv7, i386, loong64, mips, mips64, mips64el, ppc, ppc64, ppc64el, riscv, riscv64, s390x, sh4, sparc64, x86_64 |
 | Definition | [soralog/xmake.lua](https://github.com/xmake-io/xmake-repo/blob/master/packages/s/soralog/xmake.lua) |
 

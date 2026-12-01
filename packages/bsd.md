@@ -22730,6 +22730,30 @@ add_requires("quickcpplib")
 ```
 
 
+### quickfix (bsd)
+
+
+| Description | *A free and open source implementation of the FIX protocol.* |
+| -- | -- |
+| Homepage | [https://github.com/quickfix/quickfix](https://github.com/quickfix/quickfix) |
+| License | QuickFIX |
+| Versions | 1.16.0 |
+| Architectures | arm, arm64, i386, ppc, ppc64, ppc64el, riscv64, sparc64, x86_64 |
+| Definition | [quickfix/xmake.lua](https://github.com/xmake-io/xmake-repo/blob/master/packages/q/quickfix/xmake.lua) |
+
+##### Install command
+
+```console
+xrepo install quickfix
+```
+
+##### Integration in the project (xmake.lua)
+
+```lua
+add_requires("quickfix")
+```
+
+
 ### quickjs-ng (bsd)
 
 
@@ -25009,7 +25033,7 @@ add_requires("sophus")
 | -- | -- |
 | Homepage | [https://github.com/xDimon/soralog](https://github.com/xDimon/soralog) |
 | License | Apache-2.0 |
-| Versions | v0.4.0, v0.4.1 |
+| Versions | v0.4.0, v0.4.1, v0.5.0 |
 | Architectures | arm, arm64, i386, ppc, ppc64, ppc64el, riscv64, sparc64, x86_64 |
 | Definition | [soralog/xmake.lua](https://github.com/xmake-io/xmake-repo/blob/master/packages/s/soralog/xmake.lua) |
 
