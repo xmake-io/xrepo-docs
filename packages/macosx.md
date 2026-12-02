@@ -30713,7 +30713,7 @@ add_requires("praxo-core")
 | -- | -- |
 | Homepage | [https://github.com/axisvela/praxo-core](https://github.com/axisvela/praxo-core) |
 | License | MIT |
-| Versions | 0.9.0 |
+| Versions | 0.9.0, 0.12.0 |
 | Architectures | arm64, x86_64 |
 | Definition | [praxo-core-cpp/xmake.lua](https://github.com/xmake-io/xmake-repo/blob/master/packages/p/praxo-core-cpp/xmake.lua) |
 
@@ -40436,7 +40436,7 @@ add_requires("which")
 | Description | *WIGXJPF evaluates Wigner 3j, 6j and 9j symbols accurately using prime factorisation and multi-word integer arithmetic.* |
 | -- | -- |
 | Homepage | [https://fy.chalmers.se/subatom/wigxjpf/](https://fy.chalmers.se/subatom/wigxjpf/) |
-| License | table: 0x5d63897c6db0 |
+| License | table: 0x64757bc91310 |
 | Versions | 1.13 |
 | Architectures | arm64, x86_64 |
 | Definition | [wigxjpf/xmake.lua](https://github.com/xmake-io/xmake-repo/blob/master/packages/w/wigxjpf/xmake.lua) |

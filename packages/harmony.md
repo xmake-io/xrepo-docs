@@ -19696,7 +19696,7 @@ add_requires("praxo-core")
 | -- | -- |
 | Homepage | [https://github.com/axisvela/praxo-core](https://github.com/axisvela/praxo-core) |
 | License | MIT |
-| Versions | 0.9.0 |
+| Versions | 0.9.0, 0.12.0 |
 | Architectures | arm64-v8a, armeabi-v7a, x86, x86_64 |
 | Definition | [praxo-core-cpp/xmake.lua](https://github.com/xmake-io/xmake-repo/blob/master/packages/p/praxo-core-cpp/xmake.lua) |
 
